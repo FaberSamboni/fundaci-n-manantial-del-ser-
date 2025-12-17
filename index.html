@@ -176,68 +176,73 @@
         </div>
     </section>
 
-    <!-- PROGRAMAS -->
-    <section id="programas" class="programs-section">
-        <div class="container">
-            <div class="section-header">
-                <h2>Nuestros Programas</h2>
-                <p>Iniciativas que cambian vidas</p>
+
+
+ <!-- PROGRAMAS -->
+<section id="programas" class="programs-section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Nuestros Programas</h2>
+            <p>Iniciativas que cambian vidas</p>
+        </div>
+        
+        <div class="programs-grid">
+            <!-- Programa 1 -->
+            <div class="program-card">
+                <div class="program-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="program-content">
+                    <h3>Educación Inclusiva</h3>
+                    <p>Becas escolares, tutorías y talleres educativos para niños y jóvenes...</p>
+                    <ul>
+                        <li>✓ Becas completas</li>
+                        <li>✓ Refuerzo escolar</li>
+                        <li>✓ Talleres tecnológicos</li>
+                    </ul>
+                    <button class="btn-program" onclick="openModal('educacion')">Ver más</button>
+                </div>
             </div>
             
-            <div class="programs-grid">
-                <!-- Programa 1 -->
-                <div class="program-card">
-                    <div class="program-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <div class="program-content">
-                        <h3>Educación Inclusiva</h3>
-                        <p>Becas escolares, tutorías y talleres educativos para niños y jóvenes en situación vulnerable.</p>
-                        <ul>
-                            <li>✓ Becas completas</li>
-                            <li>✓ Refuerzo escolar</li>
-                            <li>✓ Talleres tecnológicos</li>
-                        </ul>
-                        <button class="btn-program" onclick="openModal('educacion')">Ver más</button>
-                    </div>
+            <!-- Programa 2 -->
+            <div class="program-card">
+                <div class="program-icon">
+                    <i class="fas fa-heartbeat"></i>
                 </div>
-                
-                <!-- Programa 2 -->
-                <div class="program-card">
-                    <div class="program-icon">
-                        <i class="fas fa-heartbeat"></i>
-                    </div>
-                    <div class="program-content">
-                        <h3>Salud Comunitaria</h3>
-                        <p>Jornadas de salud, prevención y atención básica para familias necesitadas.</p>
-                        <ul>
-                            <li>✓ Jornadas médicas</li>
-                            <li>✓ Campañas de vacunación</li>
-                            <li>✓ Salud preventiva</li>
-                        </ul>
-                        <button class="btn-program" onclick="openModal('salud')">Ver más</button>
-                    </div>
+                <div class="program-content">
+                    <h3>Salud Comunitaria</h3>
+                    <p>Jornadas de salud, prevención y atención básica para familias...</p>
+                    <ul>
+                        <li>✓ Jornadas médicas</li>
+                        <li>✓ Campañas de vacunación</li>
+                        <li>✓ Salud preventiva</li>
+                    </ul>
+                    <button class="btn-program" onclick="openModal('salud')">Ver más</button>
                 </div>
-                
-                <!-- Programa 3 -->
-                <div class="program-card">
-                    <div class="program-icon">
-                        <i class="fas fa-home"></i>
-                    </div>
-                    <div class="program-content">
-                        <h3>Vivienda Digna</h3>
-                        <p>Mejoramiento de viviendas y construcción de espacios seguros para familias.</p>
-                        <ul>
-                            <li>✓ Mejoramiento de viviendas</li>
-                            <li>✓ Construcción comunitaria</li>
-                            <li>✓ Materiales de construcción</li>
-                        </ul>
-                        <button class="btn-program" onclick="openModal('vivienda')">Ver más</button>
-                    </div>
+            </div>
+            
+            <!-- Programa 3 -->
+            <div class="program-card">
+                <div class="program-icon">
+                    <i class="fas fa-home"></i>
+                </div>
+                <div class="program-content">
+                    <h3>Vivienda Digna</h3>
+                    <p>Mejoramiento de viviendas y construcción de espacios seguros...</p>
+                    <ul>
+                        <li>✓ Mejoramiento de viviendas</li>
+                        <li>✓ Construcción comunitaria</li>
+                        <li>✓ Materiales de construcción</li>
+                    </ul>
+                    <button class="btn-program" onclick="openModal('vivienda')">Ver más</button>
                 </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
+
+
+
 
     <!-- FORMULARIO DE CONTACTO GRATUITO -->
     <section id="contacto" class="contact-section">
@@ -422,20 +427,62 @@
         </div>
     </footer>
 
-    <!-- MODALES -->
+       <!-- MODALES -->
     <div id="modalOverlay" class="modal-overlay"></div>
-    
+
     <!-- MODAL EDUCACIÓN -->
     <div id="modalEducacion" class="modal">
         <div class="modal-content">
             <span class="close-modal">&times;</span>
             <h3>Educación Inclusiva</h3>
             <div class="modal-body">
-                <img src="img/programas/educacion.jpg" alt="Programa de educación" loading="lazy">
+                <img src="img/programas/prueba1.jpg" alt="Programa de educación" loading="lazy">
                 <p>Programa integral que brinda acceso educativo a niños y jóvenes...</p>
             </div>
         </div>
     </div>
+
+
+
+<!-- MODAL SALUD -->
+<div id="modalSalud" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h3>Salud Comunitaria</h3>
+        <div class="modal-body">
+            <img src="img/programas/prueba1.jpg" alt="Programa de salud comunitaria" loading="lazy">
+            <p>Programa integral que brinda acceso educativo a niños y jóvenes...</p>
+            <!-- resto del contenido del modal -->
+        </div>
+    </div>
+</div>
+
+
+
+<!-- MODAL VIVIENDA -->
+<div id="modalVivienda" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h3>Vivienda Digna</h3>
+        <div class="modal-body">
+            <img src="img/programas/prueba1.jpg" alt="Programa de vivienda digna" loading="lazy">
+            <p>Programa integral que brinda acceso educativo a niños y jóvenes...</p>
+            <!-- resto del contenido del modal -->
+        </div>
+    </div>
+</div>
+
+
+
+<!-- JavaScript -->
+<script>
+// Tu código JavaScript aquí
+function openModal(tipo) {
+    // Código para abrir modales
+}
+</script>
+
+
 
     <!-- SCRIPTS -->
     <script src="script.js"></script>
