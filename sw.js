@@ -3,10 +3,13 @@ const CACHE_NAME = 'fundacion-cache-v1';
 const urlsToCache = [
   '/',
   '/index.html',
+  '/proyectos.html',
   '/gracias.html',
   '/style.css',
+  '/proyectos.css',
   '/assets/css/responsive.css',
   '/script.js',
+  '/proyectos.js',
   '/manifest.json',
   // Imágenes críticas
   '/img/icons/logo.svg',

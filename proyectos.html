@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos - Fundación Manantial del Ser</title>
+    
+    <!-- META TAGS -->
+    <meta name="description" content="Proyectos sociales de la Fundación Manantial del Ser en Popayán">
+    
+    <!-- RECURSOS EXTERNOS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS PROPIO -->
+    <link rel="stylesheet" href="style.css">           <!-- CSS principal -->
+    <link rel="stylesheet" href="proyectos.css">       <!-- CSS específico para proyectos -->
+    
+    <!-- PWA Y FAVICON -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2C3E50">
+    <link rel="icon" href="img/icons/favicon.ico">
+</head>
+
+<body>
+    <!-- LOADING -->
+    <div id="loading">
+        <div class="spinner">
+            <i class="fas fa-project-diagram fa-spin"></i>
+            <p>Cargando proyectos...</p>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header id="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="img/icons/logo.png" alt="Logo" width="80" height="120">
+                <div class="logo-text">
+                    <h1>Fundación Manantial del Ser</h1>
+                    <p>Transformando vidas desde 2005</p>
+                </div>
+            </a>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="index.html#nosotros" class="nav-link">Nosotros</a></li>
+                    <li><a href="index.html#programas" class="nav-link">Programas</a></li>
+                    <li><a href="proyectos.html" class="nav-link active">Proyectos</a></li>
+                    <li><a href="index.html#contacto" class="nav-link">Contacto</a></li>
+                    <li><a href="index.html#donar" class="btn-donar">Donar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO DE PROYECTOS -->
+    <section class="projects-hero">
+        <div class="container">
+            <div class="projects-hero-content">
+                <h1>Nuestros Proyectos</h1>
+                <p>Descubre las iniciativas que transforman comunidades en Popayán y el Cauca</p>
+                <a href="#projects-list" class="btn btn-primary">
+                    <i class="fas fa-arrow-down"></i> Ver Proyectos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- LISTA DE PROYECTOS -->
+    <section id="projects-list" class="projects-list-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Proyectos Destacados</h2>
+                <p>Conoce nuestras iniciativas más importantes</p>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- PROYECTO 1 -->
+                <div class="project-item">
+                    <div class="project-image">
+                        <img src="img/proyectos/educacion.jpg" alt="Proyecto Educación">
+                        <div class="project-badge completed">Completado</div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Educación</span>
+                        <h3>Aulas Digitales 2023</h3>
+                        <p class="project-desc">
+                            Implementación de tecnología educativa en 5 escuelas rurales del Cauca.
+                        </p>
+                        
+                        <div class="project-details">
+                            <div class="detail">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Popayán, Cauca</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-users"></i>
+                                <span>500 estudiantes</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>2023</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-dollar-sign"></i>
+                                <span>$50M COP</span>
+                            </div>
+                        </div>
+                        
+                        <div class="project-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%"></div>
+                            </div>
+                            <span class="progress-text">100% completado</span>
+                        </div>
+                        
+                        <a href="#" class="btn btn-secondary">
+                            <i class="fas fa-info-circle"></i> Ver detalles
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- PROYECTO 2 -->
+                <div class="project-item">
+                    <div class="project-image">
+                        <img src="img/proyectos/salud.jpg" alt="Proyecto Salud">
+                        <div class="project-badge in-progress">En Progreso</div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Salud</span>
+                        <h3>Jornadas de Salud 2024</h3>
+                        <p class="project-desc">
+                            Campañas de atención médica gratuita en comunidades rurales.
+                        </p>
+                        
+                        <div class="project-details">
+                            <div class="detail">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Cauca Rural</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-users"></i>
+                                <span>2,000 personas</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>2024</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-dollar-sign"></i>
+                                <span>$30M COP</span>
+                            </div>
+                        </div>
+                        
+                        <div class="project-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 65%"></div>
+                            </div>
+                            <span class="progress-text">65% completado</span>
+                        </div>
+                        
+                        <a href="#" class="btn btn-secondary">
+                            <i class="fas fa-info-circle"></i> Ver detalles
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- PROYECTO 3 -->
+                <div class="project-item">
+                    <div class="project-image">
+                        <img src="img/proyectos/vivienda.jpg" alt="Proyecto Vivienda">
+                        <div class="project-badge planned">Planificado</div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Vivienda</span>
+                        <h3>Viviendas Dignas 2025</h3>
+                        <p class="project-desc">
+                            Construcción de viviendas para familias desplazadas.
+                        </p>
+                        
+                        <div class="project-details">
+                            <div class="detail">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>La Venta, Popayán</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-users"></i>
+                                <span>20 familias</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>2025</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-dollar-sign"></i>
+                                <span>$120M COP</span>
+                            </div>
+                        </div>
+                        
+                        <div class="project-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 15%"></div>
+                            </div>
+                            <span class="progress-text">15% completado</span>
+                        </div>
+                        
+                        <a href="#" class="btn btn-secondary">
+                            <i class="fas fa-info-circle"></i> Ver detalles
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA PARA PROYECTOS -->
+    <section class="projects-cta">
+        <div class="container">
+            <div class="projects-cta-content">
+                <h2>¿Quieres apoyar nuestros proyectos?</h2>
+                <p>Tu contribución hace posible que continuemos transformando vidas</p>
+                <div class="cta-buttons">
+                    <a href="index.html#donar" class="btn btn-primary">
+                        <i class="fas fa-donate"></i> Hacer una donación
+                    </a>
+                    <a href="index.html#contacto" class="btn btn-secondary">
+                        <i class="fas fa-hands-helping"></i> Ser voluntario
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <img src="img/icons/logo.svg" alt="Logo" width="40" height="40">
+                        <h3>Fundación Manantial del Ser</h3>
+                    </div>
+                    <p>Transformando vidas en Popayán desde 2005</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/573146500759" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="mailto:fabergears@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="index.html#nosotros">Nosotros</a></li>
+                        <li><a href="index.html#programas">Programas</a></li>
+                        <li><a href="proyectos.html">Proyectos</a></li>
+                        <li><a href="index.html#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Calle 20 #33-11, Popayán</li>
+                        <li><i class="fas fa-phone"></i> +57 (314) 6500759</li>
+                        <li><i class="fas fa-envelope"></i> fabergears@gmail.com</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Recibe novedades de nuestros proyectos</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Tu email" required>
+                        <button type="submit">Suscribir</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Fundación Manantial del Ser. Todos los derechos reservados.</p>
+                <p>Popayán, Cauca - Colombia</p>
+                <p class="made-with">Hecho con ❤️ para la comunidad</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="script.js"></script>           <!-- JS principal -->
+    <script src="proyectos.js"></script>        <!-- JS específico para proyectos -->
+</body>
+</html>

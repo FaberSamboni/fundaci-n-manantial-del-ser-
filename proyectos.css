@@ -1,0 +1,283 @@
+/* ==============================================
+   proyectos.css
+   ESTILOS ESPECÍFICOS PARA PROYECTOS.HTML
+============================================== */
+
+/* HERO DE PROYECTOS */
+.projects-hero {
+    background: linear-gradient(rgba(44, 62, 80, 0.95), rgba(44, 62, 80, 0.95));
+    color: white;
+    padding: 140px 0 80px;
+    margin-top: 80px;
+    text-align: center;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+}
+
+.projects-hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.projects-hero h1 {
+    font-size: 3.2rem;
+    margin-bottom: 1.5rem;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.projects-hero p {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+/* LISTA DE PROYECTOS */
+.projects-list-section {
+    padding: 5rem 0;
+    background: #f8f9fa;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 2.5rem;
+    margin-top: 3rem;
+}
+
+/* TARJETA DE PROYECTO */
+.project-item {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.project-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.project-image {
+    height: 250px;
+    overflow: hidden;
+    position: relative;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.project-item:hover .project-image img {
+    transform: scale(1.05);
+}
+
+.project-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 0.5rem 1.2rem;
+    border-radius: 25px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: white;
+    z-index: 2;
+}
+
+.project-badge.completed {
+    background: #27ae60;
+}
+
+.project-badge.in-progress {
+    background: #f39c12;
+}
+
+.project-badge.planned {
+    background: #3498db;
+}
+
+.project-info {
+    padding: 2rem;
+}
+
+.project-category {
+    display: inline-block;
+    background: #ecf0f1;
+    color: #2c3e50;
+    padding: 0.4rem 1rem;
+    border-radius: 25px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.project-info h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.project-desc {
+    color: #7f8c8d;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+/* DETALLES DEL PROYECTO */
+.project-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+    padding: 1.5rem 0;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.detail {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
+
+.detail i {
+    color: #27ae60;
+    font-size: 1.1rem;
+    width: 20px;
+}
+
+/* BARRA DE PROGRESO */
+.project-progress {
+    margin: 1.5rem 0;
+}
+
+.progress-bar {
+    height: 8px;
+    background: #ecf0f1;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 0.5rem;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #27ae60, #2ecc71);
+    border-radius: 4px;
+    width: 0%;
+    transition: width 1.2s ease;
+}
+
+.progress-text {
+    font-size: 0.9rem;
+    color: #7f8c8d;
+    text-align: right;
+}
+
+/* CTA PARA PROYECTOS */
+.projects-cta {
+    background: linear-gradient(135deg, #2c3e50 0%, #27ae60 100%);
+    color: white;
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.projects-cta-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.projects-cta h2 {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+}
+
+.projects-cta p {
+    font-size: 1.2rem;
+    margin-bottom: 2.5rem;
+    opacity: 0.9;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+    .projects-hero {
+        padding: 120px 0 60px;
+        min-height: 50vh;
+    }
+    
+    .projects-hero h1 {
+        font-size: 2.8rem;
+    }
+    
+    .projects-grid {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .projects-hero {
+        padding: 100px 0 50px;
+        min-height: 40vh;
+    }
+    
+    .projects-hero h1 {
+        font-size: 2.3rem;
+    }
+    
+    .projects-hero p {
+        font-size: 1.1rem;
+    }
+    
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .project-image {
+        height: 220px;
+    }
+    
+    .project-details {
+        grid-template-columns: 1fr;
+    }
+    
+    .projects-cta h2 {
+        font-size: 2.2rem;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .projects-hero {
+        padding: 80px 0 40px;
+    }
+    
+    .projects-hero h1 {
+        font-size: 2rem;
+    }
+    
+    .project-info {
+        padding: 1.5rem;
+    }
+    
+    .projects-cta {
+        padding: 4rem 0;
+    }
+}
