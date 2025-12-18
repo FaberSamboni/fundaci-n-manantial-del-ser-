@@ -1,22 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://fabersamboni.github.io/Fundacion-Manantial-del-Ser/</loc>
+    <loc>https://fabersamboni.github.io/fundaci-n-manantial-del-ser-/</loc>
     <lastmod>2024-01-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   
-  <!-- NUEVA URL - PÁGINA DE PROYECTOS -->
+  <!-- PÁGINA DE PROYECTOS -->
   <url>
-    <loc>https://fabersamboni.github.io/Fundacion-Manantial-del-Ser/proyectos.html</loc>
+    <loc>https://fabersamboni.github.io/fundaci-n-manantial-del-ser-/proyectos.html</loc>
     <lastmod>2024-01-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   
+  <!-- PÁGINA DE AGRADECIMIENTO -->
   <url>
-    <loc>https://fabersamboni.github.io/Fundacion-Manantial-del-Ser/gracias.html</loc>
+    <loc>https://fabersamboni.github.io/fundaci-n-manantial-del-ser-/gracias.html</loc>
+    <lastmod>2024-01-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>

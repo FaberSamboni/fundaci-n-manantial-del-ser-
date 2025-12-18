@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fabersamboni.github.io/Fundacion-Manantial-del-Ser/sitemap.xml
+Sitemap: https://fabersamboni.github.io/fundaci-n-manantial-del-ser-/sitemap.xml
 
 # Bloquear recursos no necesarios para SEO
 Disallow: /assets/
